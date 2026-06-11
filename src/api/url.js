@@ -1,7 +1,7 @@
-// export const BASE_URL = "https://api.bizzedup.ai/api/admin/";
-export const BASE_URL = 'http://44.226.18.62:7801/api/';
-// export const IMAGE_BASE_URL = "https://api.bizzedup.ai/api/business/";
-export const IMAGE_BASE_URL = 'http://44.226.18.62:7801/api/business/';
+export const BASE_URL = "https://api.bizzedup.ai/api/admin/";
+// export const BASE_URL = 'http://44.226.18.62:7801/api/';
+export const IMAGE_BASE_URL = "https://api.bizzedup.ai/api/business/";
+// export const IMAGE_BASE_URL = 'http://44.226.18.62:7801/api/business/';
 // export const BASE_URL = "https://api.codingacademy.world/api/admin/";
 // export const IMAGE_BASE_URL = "https://api.codingacademy.world/api/business/";
 // export const BASE_URL = "https://0p886qg5-7800.inc1.devtunnels.ms/api/admin";
