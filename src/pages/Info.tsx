@@ -43,6 +43,7 @@ const Info: React.FC = () => {
     try {
       const response = await getUserInfoMap(id);
       const data = response?.data?.data;
+      console.log(response?.data, "respo=====")
       setInfoData(data);
 
       const coordinates = data?.location?.coordinates;
